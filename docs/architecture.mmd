@@ -1,0 +1,16 @@
+flowchart TB
+    client["Windows HTTP client"]
+    subgraph vpc["AWS us-east-1 - shared lab VPC"]
+        gateway["Internet gateway"]
+        subgraph public_subnet["Application public subnet - verified IGW route"]
+            api["EC2 / Cloud9 - Node.js API under systemd"]
+            journal["Local systemd journal"]
+        end
+        database[("Amazon RDS MySQL - supplierdb - private endpoint")]
+        previous["Existing lab application node"]
+    end
+    client -->|"HTTP TCP 3000"| gateway
+    gateway -->|"EC2 SG: client IPv4 /32"| api
+    api -->|"Verified TLS - TCP 3306"| database
+    api -->|"Request and lifecycle logs"| journal
+    previous -.->|"TCP 3306 permission retained; traffic not tested"| database

@@ -1,0 +1,44 @@
+[
+    {
+        "ENI": "eni-0a3c8e26746d59f80",
+        "Description": "RDSNetworkInterface",
+        "Status": "in-use",
+        "PrivateIP": "10.16.30.127",
+        "Instance": null,
+        "Type": "interface",
+        "SecurityGroups": [
+            {
+                "Id": "sg-051cfe55eb2e9d35e",
+                "Name": "DBSecurityGroup"
+            }
+        ]
+    },
+    {
+        "ENI": "eni-0f21147e6a185be8f",
+        "Description": "ENI for AWS Cloud9 environment aws-cloud9-MicroservicesIDE-536caf47ae7f48f5be5fa0e91aec71b2",
+        "Status": "in-use",
+        "PrivateIP": "10.16.10.206",
+        "Instance": "i-0343290d1ca1d2049",
+        "Type": "interface",
+        "SecurityGroups": [
+            {
+                "Id": "sg-0c2e7ec5a9b99cc1a",
+                "Name": "aws-cloud9-MicroservicesIDE-536caf47ae7f48f5be5fa0e91aec71b2-InstanceSecurityGroup-05QTie3U5hlZ"
+            }
+        ]
+    },
+    {
+        "ENI": "eni-09c1cee7f6518e115",
+        "Description": "",
+        "Status": "in-use",
+        "PrivateIP": "10.16.10.183",
+        "Instance": "i-03bacaaf6c6687f00",
+        "Type": "interface",
+        "SecurityGroups": [
+            {
+                "Id": "sg-00fc75962f8b08698",
+                "Name": "c237856a5966514l18548333t1w975050027813-Ec2AppNodeSecurityGroup-oqYLj7L2UG75"
+            }
+        ]
+    }
+]

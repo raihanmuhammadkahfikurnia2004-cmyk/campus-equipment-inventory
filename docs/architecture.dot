@@ -1,0 +1,77 @@
+digraph CampusInventory {
+  graph [
+    rankdir=TB,
+    bgcolor="#ffffff",
+    pad="0.35",
+    nodesep="0.45",
+    ranksep="0.65",
+    fontname="DejaVu Sans",
+    fontsize=18,
+    fontcolor="#132b43",
+    labelloc=t,
+    label="Campus Equipment Inventory\nAs-built deployment observed 6 December 2026 (UTC)",
+    compound=true
+  ];
+  node [
+    shape=box,
+    style="rounded,filled",
+    color="#597189",
+    fillcolor="#ffffff",
+    fontname="DejaVu Sans",
+    fontsize=12,
+    fontcolor="#132b43",
+    margin="0.22,0.16",
+    penwidth=1.4
+  ];
+  edge [
+    color="#385b7b",
+    fontcolor="#294b69",
+    fontname="DejaVu Sans",
+    fontsize=10,
+    penwidth=1.7,
+    arrowsize=0.75
+  ];
+
+  client [label="Windows HTTP client\nAllowlisted public IPv4 /32", fillcolor="#eef3fa"];
+
+  subgraph cluster_vpc {
+    label="AWS us-east-1  |  Shared lab VPC";
+    labelloc=t;
+    fontname="DejaVu Sans";
+    fontsize=14;
+    fontcolor="#294b69";
+    color="#9fb2c5";
+    fillcolor="#f7f9fc";
+    style="rounded,filled";
+    margin=22;
+
+    gateway [shape=hexagon, label="Internet gateway", fillcolor="#eef3fa"];
+
+    subgraph cluster_public {
+      label="Application public subnet\nVerified default route to IGW";
+      labeljust=r;
+      fontname="DejaVu Sans";
+      fontsize=11;
+      fontcolor="#4b647a";
+      color="#bdd1e1";
+      fillcolor="#edf5fc";
+      style="rounded,filled";
+      margin=18;
+
+      api [label="Amazon EC2 / AWS Cloud9\nNode.js + Express API\ncampus-inventory.service", fillcolor="#fff2df", color="#bf8a40"];
+      journal [label="Local systemd journal\nRequest and lifecycle events", shape=note, style=filled, fillcolor="#ffffff"];
+      { rank=same; api; journal; }
+      api -> journal [label="JSON logs", color="#6f8192", fontcolor="#546b7c"];
+    }
+
+    database [label="Amazon RDS for MySQL\nsupplierdb - private endpoint\ncampus_inventory.items", shape=cylinder, style=filled, fillcolor="#e7f5ef", color="#3d8166"];
+    previous [label="Existing lab application node\nDatabase permission preserved", fillcolor="#f0f1f4", color="#8b929d", fontcolor="#545c69"];
+    { rank=same; previous; database; }
+
+    gateway -> api [label="EC2 SG permits TCP 3000\nfrom the client IPv4 /32"];
+    api -> database [label="Verified TLS / TCP 3306\nTable-scoped application account", color="#2e7b5e", fontcolor="#28664f"];
+    previous -> database [label="TCP 3306 allowed\nTraffic not tested", style=dashed, color="#969ca6", fontcolor="#6c737e", constraint=false];
+  }
+
+  client -> gateway [label="HTTP / TCP 3000\nObserved external health + CRUD"];
+}

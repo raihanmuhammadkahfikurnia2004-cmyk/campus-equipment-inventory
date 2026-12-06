@@ -1,0 +1,80 @@
+[
+    {
+        "Table": "rtb-02b9240ad6ccc3531",
+        "Associations": [
+            {
+                "Subnet": "subnet-01de26bf1bbcf36c7",
+                "Main": false
+            },
+            {
+                "Subnet": "subnet-0b0574405e56709a3",
+                "Main": false
+            }
+        ],
+        "Routes": [
+            {
+                "DestinationCidrBlock": "10.16.0.0/16",
+                "GatewayId": "local",
+                "Origin": "CreateRouteTable",
+                "State": "active"
+            },
+            {
+                "DestinationCidrBlock": "0.0.0.0/0",
+                "GatewayId": "igw-0307c26cbe338dfa4",
+                "Origin": "CreateRoute",
+                "State": "active"
+            }
+        ]
+    },
+    {
+        "Table": "rtb-0ebd4a0c97b56d696",
+        "Associations": [
+            {
+                "Subnet": null,
+                "Main": true
+            }
+        ],
+        "Routes": [
+            {
+                "DestinationCidrBlock": "10.16.0.0/16",
+                "GatewayId": "local",
+                "Origin": "CreateRouteTable",
+                "State": "active"
+            }
+        ]
+    },
+    {
+        "Table": "rtb-0e3d592a660cfd8b9",
+        "Associations": [
+            {
+                "Subnet": "subnet-0ce9c6ff25fb70c19",
+                "Main": false
+            }
+        ],
+        "Routes": [
+            {
+                "DestinationCidrBlock": "10.16.0.0/16",
+                "GatewayId": "local",
+                "Origin": "CreateRouteTable",
+                "State": "active"
+            }
+        ]
+    },
+    {
+        "Table": "rtb-0113b7872aa7f01ca",
+        "Associations": [
+            {
+                "Subnet": "subnet-034fff7947da7cf57",
+                "Main": false
+            }
+        ],
+        "Routes": [
+            {
+                "DestinationCidrBlock": "10.16.0.0/16",
+                "GatewayId": "local",
+                "Origin": "CreateRouteTable",
+                "State": "active"
+            }
+        ]
+    }
+]

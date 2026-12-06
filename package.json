@@ -1,10 +1,10 @@
 {
   "name": "campus-equipment-inventory",
   "version": "1.0.0",
-  "description": "Campus equipment inventory REST API using AWS Lambda, API Gateway, and DynamoDB.",
-  "main": "index.js",
+  "description": "Campus equipment inventory REST API using Node.js/Express on Amazon EC2 and Amazon RDS for MySQL.",
+  "main": "src/server.mjs",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "npm run test:api",
     "start": "node src/server.mjs",
     "test:api": "node scripts/smoke-test.mjs"
   },

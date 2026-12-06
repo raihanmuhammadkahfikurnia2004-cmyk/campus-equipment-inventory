@@ -1,0 +1,3 @@
+Dec 06 16:48:38 ip-10-16-10-206.ec2.internal systemd[1]: Started campus-inventory.service - Campus Equipment Inventory API.
+Dec 06 16:48:38 ip-10-16-10-206.ec2.internal campus-inventory[18850]: {"time":"2026-12-06T16:48:38.607Z","event":"started","host":"127.0.0.1","port":3000,"bootId":"4efd9151-e3c6-4872-b066-659ea428973c"}
+Dec 06 16:49:11 ip-10-16-10-206.ec2.internal campus-inventory[18850]: {"time":"2026-12-06T16:49:11.881Z","event":"request","requestId":"3ae127c9-dc91-4ea0-8ba0-5744cfa0d5d0","method":"GET","route":"/health","status":200,"durationMs":8}

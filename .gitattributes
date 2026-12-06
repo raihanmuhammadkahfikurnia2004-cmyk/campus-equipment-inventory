@@ -1,0 +1,3 @@
+
+# Preserve captured evidence exactly, including CRLF line endings.
+docs/evidence/** -text whitespace=trailing-space,space-before-tab,cr-at-eol

@@ -1,0 +1,19 @@
+API smoke test started: 2026-12-06T15:32:11.293Z
+GET /health -> 200
+POST /items -> 201
+Synthetic item: {"itemId":"a0cbf252-047d-4beb-ac5d-7d845d5644c5","name":"Smoke-test laptop","quantity":2,"location":"Test lab"}
+GET /items/a0cbf252-047d-4beb-ac5d-7d845d5644c5 -> 200
+PUT /items/a0cbf252-047d-4beb-ac5d-7d845d5644c5 -> 200
+PUT /items/a0cbf252-047d-4beb-ac5d-7d845d5644c5 -> 200
+GET /items/a0cbf252-047d-4beb-ac5d-7d845d5644c5 -> 200
+POST /items -> 400
+POST /items -> 400
+POST /items -> 400
+POST /items -> 400
+DELETE /items/a0cbf252-047d-4beb-ac5d-7d845d5644c5 -> 204
+GET /items/a0cbf252-047d-4beb-ac5d-7d845d5644c5 -> 404
+PUT /items/a0cbf252-047d-4beb-ac5d-7d845d5644c5 -> 404
+GET /items/a0cbf252-047d-4beb-ac5d-7d845d5644c5 -> 404
+DELETE /items/a0cbf252-047d-4beb-ac5d-7d845d5644c5 -> 204
+DELETE /items/a0cbf252-047d-4beb-ac5d-7d845d5644c5 -> 204
+PASS: health, CRUD, unchanged PUT, validation, missing IDs, and cleanup.

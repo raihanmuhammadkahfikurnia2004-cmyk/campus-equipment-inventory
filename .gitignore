@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Campus inventory application
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+database.json
+database.pending.json

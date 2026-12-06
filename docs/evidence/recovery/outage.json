@@ -1,0 +1,8 @@
+{
+  "observedAt": "2026-12-06T15:50:31.952Z",
+  "itemId": "819e7870-5326-437f-a35b-f9dd973994d1",
+  "method": "GET",
+  "route": "/items/819e7870-5326-437f-a35b-f9dd973994d1",
+  "result": "ECONNREFUSED",
+  "httpStatus": null
+}

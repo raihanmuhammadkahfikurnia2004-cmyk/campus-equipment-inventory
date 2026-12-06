@@ -1,0 +1,11 @@
+{
+  "verifiedAt": "2026-12-06T15:51:06.119Z",
+  "item": {
+    "itemId": "819e7870-5326-437f-a35b-f9dd973994d1",
+    "name": "Persistence test 4e18bf56",
+    "quantity": 3,
+    "location": "Campus equipment room"
+  },
+  "result": "unchanged",
+  "scenario": "Controlled application outage with manual restart"
+}

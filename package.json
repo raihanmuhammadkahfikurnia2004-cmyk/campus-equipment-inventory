@@ -1,0 +1,28 @@
+{
+  "name": "campus-equipment-inventory",
+  "version": "1.0.0",
+  "description": "Campus equipment inventory REST API using AWS Lambda, API Gateway, and DynamoDB.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/server.mjs",
+    "test:api": "node scripts/smoke-test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raihanmuhammadkahfikurnia2004-cmyk/campus-equipment-inventory.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/raihanmuhammadkahfikurnia2004-cmyk/campus-equipment-inventory/issues"
+  },
+  "homepage": "https://github.com/raihanmuhammadkahfikurnia2004-cmyk/campus-equipment-inventory#readme",
+  "private": true,
+  "dependencies": {
+    "@inquirer/password": "5.3.2",
+    "express": "5.3.0",
+    "mysql2": "3.26.1"
+  }
+}

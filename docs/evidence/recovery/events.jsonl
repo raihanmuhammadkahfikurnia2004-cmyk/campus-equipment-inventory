@@ -1,0 +1,8 @@
+{"time":"2026-12-06T15:49:58.353Z","mode":"prepare","event":"http_response","method":"POST","route":"/items","status":201,"requestId":"36c28f2b-5cc5-4f36-8ab1-8d13c27a8975"}
+{"time":"2026-12-06T15:49:58.358Z","mode":"prepare","event":"item_created","item":{"itemId":"819e7870-5326-437f-a35b-f9dd973994d1","name":"Persistence test 4e18bf56","quantity":3,"location":"Campus equipment room"}}
+{"time":"2026-12-06T15:49:58.370Z","mode":"prepare","event":"http_response","method":"GET","route":"/items/819e7870-5326-437f-a35b-f9dd973994d1","status":200,"requestId":"a99cf389-5401-43ef-885f-e3e875c04700"}
+{"time":"2026-12-06T15:49:58.372Z","mode":"prepare","event":"PASS_BASELINE","item":{"itemId":"819e7870-5326-437f-a35b-f9dd973994d1","name":"Persistence test 4e18bf56","quantity":3,"location":"Campus equipment room"}}
+{"time":"2026-12-06T15:50:31.956Z","mode":"offline","event":"PASS_OUTAGE","observedAt":"2026-12-06T15:50:31.952Z","itemId":"819e7870-5326-437f-a35b-f9dd973994d1","method":"GET","route":"/items/819e7870-5326-437f-a35b-f9dd973994d1","result":"ECONNREFUSED","httpStatus":null}
+{"time":"2026-12-06T15:51:06.101Z","mode":"verify","event":"http_response","method":"GET","route":"/health","status":200,"requestId":"874d1483-8db3-466f-84df-27ad3b308554"}
+{"time":"2026-12-06T15:51:06.118Z","mode":"verify","event":"http_response","method":"GET","route":"/items/819e7870-5326-437f-a35b-f9dd973994d1","status":200,"requestId":"e73e0042-3de5-45a9-a8d5-3eb8ca9f9138"}
+{"time":"2026-12-06T15:51:06.120Z","mode":"verify","event":"PASS_RECOVERY","item":{"itemId":"819e7870-5326-437f-a35b-f9dd973994d1","name":"Persistence test 4e18bf56","quantity":3,"location":"Campus equipment room"},"matchesBaseline":true}

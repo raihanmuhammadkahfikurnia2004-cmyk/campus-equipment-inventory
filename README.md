@@ -194,8 +194,14 @@ The separate recovery baseline is retained. See the
 | [Cleanup](docs/cleanup.md) | Inventory cleanup and handling of the shared lab resources. |
 | [Submission checklist](docs/submission-checklist.md) | Remaining publication, video, and cleanup steps. |
 
-**Demo video:** Pending recording and upload. Add the shareable video URL here
-before submitting.
+## Video Demonstration
+
+[Watch the Campus Equipment Inventory Demonstration](https://drive.google.com/file/d/1LIjw6U1l6QjYCVeaW4vsnHkYyTPAvNiy/view?usp=drive_link)
+
+The demonstration covers live CRUD operations, persistent
+data storage, AWS EC2 and RDS deployment, security groups,
+application logging, failure recovery and architectural
+trade-offs.
 
 The video and cleanup results must be recorded separately; test success does
 not establish that those submission steps are complete. Preserve the evidence
